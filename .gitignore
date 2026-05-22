@@ -1,0 +1,17 @@
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+tmp/
+
+# Java compilado
+*.class
+
+# Logs
+*.log
+
+# Sistema operacional (Windows/macOS)
+.DS_Store
+Thumbs.db
